@@ -3,7 +3,7 @@
   "organization_projects": [
     {
       "repository": "manifoldai-research/WorldScape-Policy",
-      "stars": 77
+      "stars": 78
     },
     {
       "repository": "worldbench/awesome-vla-for-ad",
@@ -11,9 +11,9 @@
     },
     {
       "repository": "XPolicyLab/XPolicyLab",
-      "stars": 638
+      "stars": 639
     }
   ],
-  "total_stars_earned": 1426,
+  "total_stars_earned": 1428,
   "rank": "B"
 }
